@@ -233,7 +233,7 @@ argus-files:upload_file(
 
 本地 MCP 工作原理：
 1. `@bestfunc-com/argus-file-mcp` 通过 npx 启动本地 Node 进程
-2. 进程读本地文件 → HTTP multipart 直传 `https://argus.bestfunc.com/api/transfers/upload`
+2. 进程读本地文件 → HTTP multipart 直传 `https://a.bestfunc.com/api/transfers/upload`
 3. Server 入 MinIO → WebSocket 通知 Agent → Agent 从 MinIO 拉回来
 4. AI 只看到 `{transfer_id, file_size, status}` 这种短 JSON
 

@@ -33,7 +33,7 @@ ESM，所以 ESM 产物在新版 Node 上跑得通；但 **Node 18 / 20 没有�
   "type": "stdio",
   "command": "node",
   "args": ["${CLAUDE_PLUGIN_ROOT}/local-mcp/argus-file-mcp/index.js"],
-  "env": { "ARGUS_ENDPOINT": "https://argus.bestfunc.com" }
+  "env": { "ARGUS_ENDPOINT": "https://a.bestfunc.com" }
 }
 ```
 

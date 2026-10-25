@@ -13,8 +13,8 @@
   "mcpServers": {
     "argus": {
       "type": "http",
-      "url": "https://argus.bestfunc.com/api/mcp",
-      "httpUrl": "https://argus.bestfunc.com/api/mcp",
+      "url": "https://a.bestfunc.com/api/mcp",
+      "httpUrl": "https://a.bestfunc.com/api/mcp",
       "timeout": 330000
     },
     "argus-files": {
@@ -22,7 +22,7 @@
       "command": "node",
       "args": ["${CLAUDE_PLUGIN_ROOT}/local-mcp/argus-file-mcp/index.js"],
       "env": {
-        "ARGUS_ENDPOINT": "https://argus.bestfunc.com"
+        "ARGUS_ENDPOINT": "https://a.bestfunc.com"
       }
     }
   }

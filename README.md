@@ -5,7 +5,7 @@
 一条命令接入 16 个 AI skill + 两个 MCP connector（远程 + 本地），覆盖 Agent 盘点、健康检查、故障排查、批量操作、服务器巡检、远程终端、SQL、**大文件传输**、API 代理、隧道管理、远程桌面操控、远程浏览器、**运维知识速查**等场景。MCP 认证走 OAuth，首次使用自动弹出 Argus 浏览器授权页，无需手动配 token。
 
 **双 MCP 架构：**
-- `argus` (远程 HTTP) — 73 个工具，走 `https://argus.bestfunc.com/api/mcp`
+- `argus` (远程 HTTP) — 73 个工具，走 `https://a.bestfunc.com/api/mcp`
 - `argus-files` (本地 stdio, 由 `@bestfunc-com/argus-file-mcp` 提供) — 4 个大文件/直传工具，绕开 MCP base64 内联限制，AI context 开销与文件大小完全解耦
 
 ## 快速开始
@@ -55,7 +55,7 @@ Qwen Code 会自动把 Claude plugin 格式转成 Qwen extensions 格式并写�
 
 ### 其他支持 MCP 的客户端（Cursor / Zed / Cline 等）
 
-本仓库 skill 是纯 Markdown，按客户端各自的规范复制到对应目录即可；MCP connector 单独按客户端 UI 手动配，URL 填 `https://argus.bestfunc.com/api/mcp`，留空 OAuth Client ID/Secret 走自动注册（OAuth 2.0 + PKCE + RFC 7591 DCR）。
+本仓库 skill 是纯 Markdown，按客户端各自的规范复制到对应目录即可；MCP connector 单独按客户端 UI 手动配，URL 填 `https://a.bestfunc.com/api/mcp`，留空 OAuth Client ID/Secret 走自动注册（OAuth 2.0 + PKCE + RFC 7591 DCR）。
 
 ---
 
@@ -110,7 +110,7 @@ Qwen Code 会自动把 Claude plugin 格式转成 Qwen extensions 格式并写�
 
 ## MCP 工具
 
-本 plugin 会在你的 Claude Code 会话里注册 `argus` MCP server（`https://argus.bestfunc.com/api/mcp`），暴露 91 个工具，覆盖 agent / command / computer_use / browser / file / sql / proxy / tunnel / sentinel / software / version 十一个业务组。
+本 plugin 会在你的 Claude Code 会话里注册 `argus` MCP server（`https://a.bestfunc.com/api/mcp`），暴露 91 个工具，覆盖 agent / command / computer_use / browser / file / sql / proxy / tunnel / sentinel / software / version 十一个业务组。
 其中 43 个操作远端设备，19 个（sentinel 组）用于维护 Argus 自身的告警规则、巡检任务与知识 Skill，不接触任何被管机器。
 
 工具权限分三级：
