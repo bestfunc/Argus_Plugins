@@ -13894,7 +13894,7 @@ var import_promises = require("node:fs/promises");
 var CONFIG_PATH = process.env.ARGUS_LOCAL_MCP_CONFIG || (0, import_node_path.join)((0, import_node_os.homedir)(), ".argus", "local-mcp.json");
 var CONFIG_DIR = (0, import_node_path.dirname)(CONFIG_PATH);
 async function loadConfig() {
-  const endpoint = process.env.ARGUS_ENDPOINT || "https://argus.bestfunc.com";
+  const endpoint = process.env.ARGUS_ENDPOINT || "https://a.bestfunc.com";
   try {
     const raw = await (0, import_promises.readFile)(CONFIG_PATH, "utf-8");
     const data = JSON.parse(raw);
